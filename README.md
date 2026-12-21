@@ -90,7 +90,7 @@ MySQL · SonarQube · GitHub Actions
   </picture>
 </p>
 
-<p align="center"><sub>The snake eats what I commit. Mostly at night.</sub></p>
+<p align="center"><sub>The snake eats what I commit.</sub></p>
 
 ---
 
