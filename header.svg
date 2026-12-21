@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Abhyudai Singh Bais — Agent engineer, AI/ML enthusiast, late-night builder, morning sleeper">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#111827"/>
+      <stop offset="1" stop-color="#1b1035"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <!-- ledger lines -->
+  <g stroke="#ffffff" stroke-opacity="0.06">
+    <line x1="0" y1="64" x2="1200" y2="64"/>
+    <line x1="0" y1="128" x2="1200" y2="128"/>
+    <line x1="0" y1="192" x2="1200" y2="192"/>
+    <line x1="0" y1="256" x2="1200" y2="256"/>
+  </g>
+  <!-- moon -->
+  <circle cx="1062" cy="78" r="34" fill="#fbbf24"/>
+  <circle cx="1046" cy="66" r="30" fill="#141126"/>
+  <!-- stars -->
+  <g fill="#f9fafb">
+    <circle cx="884" cy="238" r="3" opacity="0.5"/>
+    <circle cx="940" cy="196" r="2.5" opacity="0.8"/>
+    <circle cx="990" cy="248" r="3" opacity="0.6"/>
+    <circle cx="1042" cy="202" r="2.5" opacity="0.9"/>
+    <circle cx="1108" cy="240" r="3" opacity="0.5"/>
+    <circle cx="1146" cy="178" r="2" opacity="0.7"/>
+  </g>
+  <!-- paw prints walking across -->
+  <g fill="#f59e0b">
+    <g opacity="0.35">
+      <ellipse cx="880" cy="252" rx="16" ry="12"/>
+      <circle cx="858" cy="232" r="6"/><circle cx="874" cy="224" r="6"/>
+      <circle cx="892" cy="224" r="6"/><circle cx="904" cy="234" r="6"/>
+    </g>
+    <g opacity="0.65">
+      <ellipse cx="962" cy="222" rx="16" ry="12"/>
+      <circle cx="940" cy="202" r="6"/><circle cx="956" cy="194" r="6"/>
+      <circle cx="974" cy="194" r="6"/><circle cx="986" cy="204" r="6"/>
+    </g>
+    <g>
+      <ellipse cx="1044" cy="252" rx="16" ry="12"/>
+      <circle cx="1022" cy="232" r="6"/><circle cx="1038" cy="224" r="6"/>
+      <circle cx="1056" cy="224" r="6"/><circle cx="1068" cy="234" r="6"/>
+    </g>
+  </g>
+  <text x="64" y="96" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#f9fafb">Abhyudai Singh Bais</text>
+  <text x="66" y="148" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="url(#accent)">Agent engineer · AI/ML enthusiast · late-night builder · morning sleeper</text>
+  <text x="66" y="196" font-family="Consolas, Menlo, monospace" font-size="19" fill="#9ca3af">commits at 2am, regrets at 9am</text>
+  <text x="66" y="252" font-family="Consolas, Menlo, monospace" font-size="19" fill="#6ee7b7">$ whoami</text>
+  <rect x="172" y="234" width="11" height="22" fill="#6ee7b7">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+</svg>
