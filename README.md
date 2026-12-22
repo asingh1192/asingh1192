@@ -57,11 +57,7 @@ All patients are synthetic.
 
 ### other work
 
-**[kolma](https://github.com/LangerSword/kolma)** is our team's compression
-engine: eight methods behind one interface, and an Analyzer that samples a
-file and measures before choosing. My part was the Analyzer integration,
-including vetoing already-compressed files like JPEG and MP4, plus the
-benchmark design. **[Low-code-agent](https://github.com/asingh1192/Low-code-agent)**
+**[Low-code-agent](https://github.com/asingh1192/Low-code-agent)**
 turns a goal written in plain language into an Observer → Analyst →
 Decision-Maker pipeline over FastAPI, Streamlit, MySQL, and Gemini.
 
